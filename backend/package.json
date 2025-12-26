@@ -1,0 +1,27 @@
+{
+  "name": "rationchain-backend",
+  "version": "1.0.0",
+  "description": "RationChain Backend API Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["blockchain", "hyperledger", "ration", "pds"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2",
+    "fabric-network": "^2.2.18",
+    "fabric-ca-client": "^2.2.18",
+    "ws": "^8.14.2",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
